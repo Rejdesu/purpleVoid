@@ -1931,7 +1931,7 @@
 		"editorIndentGuide.activeBackground1": "#2a2a2a",
 		"editorRuler.foreground": "#212121",
 		"editorBracketMatch.background": "#9378DD33",
-		"editorBracketMatch.border": "#9378DD",
+		"editorBracketMatch.border": "#905fff7e",
 		"editor.foldBackground": "#1f1f1f4d",
 		"editorOverviewRuler.background": "#25252500",
 		"editorOverviewRuler.border": "#00000000",
